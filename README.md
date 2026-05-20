@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏡 AkıllıEmlak
+# AkıllıEmlak
 
 ### AI-Powered Real Estate & Lifestyle Discovery Platform
 
@@ -18,7 +18,7 @@ Transforming traditional real estate search into an intelligent conversational e
 
 ---
 
-# ✨ What is AkıllıEmlak?
+# What is AkıllıEmlak?
 
 AkıllıEmlak is an AI-native real estate platform designed around natural language interaction and intelligent recommendation systems.
 
@@ -30,13 +30,13 @@ The platform understands intent, performs semantic retrieval, analyzes contextua
 
 ---
 
-# 🧠 Core Capabilities
+# Core Capabilities
 
 <table>
 <tr>
 <td width="50%">
 
-## 🔍 Natural Language Search
+## Natural Language Search
 
 - Conversational property discovery
 - Intent analysis & parsing
@@ -48,7 +48,7 @@ The platform understands intent, performs semantic retrieval, analyzes contextua
 
 <td width="50%">
 
-## 🏡 AI Recommendation Engine
+## AI Recommendation Engine
 
 - RAG-based explanations
 - AI-powered ranking
@@ -62,7 +62,7 @@ The platform understands intent, performs semantic retrieval, analyzes contextua
 <tr>
 <td width="50%">
 
-## 🖼️ AI Visual Analysis
+## AI Visual Analysis
 
 - Interior quality analysis
 - Brightness detection
@@ -74,7 +74,7 @@ The platform understands intent, performs semantic retrieval, analyzes contextua
 
 <td width="50%">
 
-## 📍 Contextual Intelligence
+## Contextual Intelligence
 
 - Noise analysis
 - Transportation accessibility
@@ -88,7 +88,9 @@ The platform understands intent, performs semantic retrieval, analyzes contextua
 
 ---
 
-# 🏗️ High-Level Architecture
+# High-Level Architecture
+
+
 
 <div align="center">
 
@@ -110,9 +112,10 @@ AI-Powered Recommendation
 
 </div>
 
+<img src="./RAG%20Mimari.png">
 ---
 
-# ⚙️ Technology Stack
+# Technology Stack
 
 <table>
 <tr>
@@ -171,7 +174,7 @@ AI-Powered Recommendation
 
 ---
 
-# 📊 AI Processing Pipeline
+# AI Processing Pipeline
 
 <table>
 <tr>
@@ -185,7 +188,7 @@ Listing visuals are uploaded and processed asynchronously.
 
 <td align="center">
 
-### 🧠 AI Analysis
+### AI Analysis
 
 Visual AI services extract meaningful metadata and contextual insights.
 
@@ -193,7 +196,7 @@ Visual AI services extract meaningful metadata and contextual insights.
 
 <td align="center">
 
-### 🔎 Embeddings
+### Embeddings
 
 AI-generated features are transformed into searchable embeddings.
 
@@ -201,7 +204,7 @@ AI-generated features are transformed into searchable embeddings.
 
 <td align="center">
 
-### ⚡ Semantic Retrieval
+### Semantic Retrieval
 
 Hybrid retrieval pipelines generate intelligent recommendations.
 
@@ -211,7 +214,7 @@ Hybrid retrieval pipelines generate intelligent recommendations.
 
 ---
 
-# ☁️ Infrastructure Philosophy
+# Infrastructure Philosophy
 
 AkıllıEmlak is designed as a cloud-native and AI-oriented platform with support for:
 
@@ -225,7 +228,7 @@ AkıllıEmlak is designed as a cloud-native and AI-oriented platform with suppor
 
 ---
 
-# 📡 Observability & Monitoring
+# Observability & Monitoring
 
 <div align="center">
 
@@ -237,7 +240,7 @@ AkıllıEmlak is designed as a cloud-native and AI-oriented platform with suppor
 
 ---
 
-# 🔐 Security
+# Security
 
 <table>
 <tr>
@@ -256,7 +259,7 @@ AkıllıEmlak is designed as a cloud-native and AI-oriented platform with suppor
 
 ---
 
-# 🚀 Vision
+# Vision
 
 AkıllıEmlak aims to redefine how people discover homes by combining:
 
